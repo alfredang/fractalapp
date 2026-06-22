@@ -4,6 +4,11 @@
 
 ![Fractal Wallpaper — Create screen](screenshot.png)
 
+<a href="https://apps.apple.com/us/app/tertiary-fractal/id6780266278">
+  <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" height="48">
+</a>
+
+[![App Store](https://img.shields.io/badge/App%20Store-Tertiary%20Fractal-0D96F6.svg?logo=apple)](https://apps.apple.com/us/app/tertiary-fractal/id6780266278)
 [![Platform](https://img.shields.io/badge/platform-iOS%20%7C%20iPadOS-blue.svg)](https://www.apple.com/ios/)
 [![iOS](https://img.shields.io/badge/iOS-18.0%2B-lightgrey.svg)](https://developer.apple.com/ios/)
 [![Swift](https://img.shields.io/badge/Swift-6.0-orange.svg)](https://swift.org)
